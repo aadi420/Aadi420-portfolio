@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adarsh Ashodiya</title>
+<meta name="description" content="Portfolio of Adarsh Ashodiya, a software engineer in Ahmedabad who builds desktop apps for Windows and macOS with Electron, TypeScript and Node.js.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&family=Shrikhand&display=swap">
+<style>
+/* Uttarayan, Ahmedabad's kite festival, printed like a matchbox label. By day a marigold sky; the dark theme is the same roof at night. */
+:root{color-scheme:light dark;--gold:#ffbe1a;--pink:#d6175c;--teal:#007a76;--indigo:#1e1450;--cream:#fff6dc;--wood:#8a451c;--wood2:#b8642c;--tile:#e2502a;
+--sky:light-dark(#ffbe1a,#2c1a6e);--ray:light-dark(#ffb000,#331f7d);--ink:light-dark(#1e1450,#fff3cf);--deep:light-dark(#1e1450,#120833);--far:light-dark(#f58a16,#46289a);--mid:light-dark(#8c1a5e,#241057);--orb:light-dark(#ec2f6b,#ffe7a3);--lit:light-dark(#ffbe1a,#ffcf4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 17px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5.4vw,64px)}h3{text-wrap:balance;font-size:21px;line-height:1.25;font-weight:700;margin:0}p{margin:0;max-width:62ch}
+a{color:inherit}svg{display:block;max-width:100%}ul,dl{list-style:none;margin:0;padding:0}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,18px)}.in{max-width:1180px;margin-inline:auto}
+.lead{font-size:clamp(18px,2vw,21px);line-height:1.45;margin-top:16px}.with{font-weight:600;margin-top:10px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:max(680px,min(100svh,860px));display:flex;flex-direction:column;background:var(--sky);isolation:isolate}
+.city{position:absolute;left:0;bottom:-1px;width:100%;height:46%;overflow:visible;z-index:-2}
+.strings{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke:light-dark(#1e1450,#f0407f);stroke-width:1.6;pointer-events:none}
+.top{display:flex;justify-content:flex-end;gap:clamp(18px,3vw,36px);padding:14px max(5vw,18px);font-weight:600}
+.top a{text-decoration:none;padding-block:10px}.top a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.hi{padding:clamp(4px,2vw,28px) max(5vw,18px) 0;width:min(640px,56%)}
+h1{font-size:clamp(54px,8.8vw,118px);line-height:.95}
+.hi p{font-size:clamp(17px,1.7vw,21px);line-height:1.4;font-weight:500;max-width:27em;margin-top:clamp(14px,2vw,24px)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:4px 22px 2px;border:0;border-radius:8px;background:var(--pink);color:#fff;font:600 17px/1.2 "Anek Latin",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b30f49}.btn.b{background:var(--deep);color:#fff}.btn.b:hover{background:#32227a}
+.kites{position:absolute;left:54%;right:2%;top:64px;height:52%}
+.kite{position:absolute;width:clamp(92px,13vw,184px);will-change:transform;transform-origin:50% 44%;color:#fff}
+.kite svg{width:100%;overflow:visible;transition:transform .25s}.kite:hover svg,.kite:focus-visible svg{transform:scale(1.09)}
+.kite text{font:600 27px "Anek Latin",system-ui,sans-serif;text-anchor:middle;fill:currentColor}
+@media(max-width:619px){.hero{min-height:0}.hi{width:auto}.kites{position:relative;left:0;right:0;top:0;margin:20px 18px 0;height:270px}.kite{width:104px}.city{height:250px}.hero::after{content:"";height:210px}}
+</style>
+<header class="hero" id="top">
+  <svg class="city" viewBox="0 0 1600 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <g id="mn"><path d="M-13,0V-150h-7v-10h40v10h-7V0ZM-10,-160V-222h-6v-9h32v9h-6V-160ZM-10,-231C-18,-248 -7,-258 0,-276C7,-258 18,-248 10,-231Z"/></g>
+      <g id="dm"><path d="M-62,0C-82,-52 -30,-78 0,-104C30,-78 82,-52 62,0ZM-3,-100h6v-26h-6ZM-74,0h148v14h-148Z"/></g>
+      <g id="sk"><path d="M-48,0C-44,-74 -20,-120 -9,-152h18C20,-120 44,-74 48,0ZM-14,-152h28v-9h-28ZM0,-161c-9,-8 -5,-18 0,-24c5,6 9,16 0,24ZM1,-182v-30l30,10l-30,10"/></g>
+      <pattern id="wn" width="46" height="62" patternUnits="userSpaceOnUse"><path d="M13,50V27a10,10 0 0 1 20,0V50Z" fill="var(--lit)"/><path d="M23,17v33M13,34h20" stroke="var(--mid)" stroke-width="2.5"/><path d="M9,50h28v4h-28Z" fill="var(--far)"/></pattern>
+      <pattern id="ja" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M11,3L19,11L11,19L3,11Z" fill="var(--mid)"/></pattern>
+      <g id="fl" stroke="var(--deep)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-9,0L-3,-42L9,0" stroke-width="12"/><path d="M-2,-46L0,-78" stroke-width="25"/><path d="M-6,-84L-30,-108L-20,-134M8,-84L24,-110L18,-140" stroke-width="9"/><circle cx="-1" cy="-107" r="13" fill="var(--deep)" stroke="none"/></g>
+      <path id="kt" d="M0,-20L18,0L0,20L-18,0ZM0,18L-6,28H6Z"/>
+    </defs>
+    <circle cx="940" cy="300" r="1300" fill="none" stroke="var(--ray)" stroke-width="2600" pathLength="48" stroke-dasharray="1 1"/>
+    <circle cx="940" cy="286" r="222" fill="var(--orb)"/>
+    <g fill="var(--far)">
+      <use href="#mn" x="250" y="380"/><use href="#mn" x="430" y="380"/><use href="#dm" x="340" y="310"/><path d="M262,310h190v190h-190Z"/>
+      <use href="#sk" x="640" y="350"/><use href="#sk" x="575" y="372"/><path d="M0,330h90v-24h80v194H0ZM450,350h270v150h-270Z"/>
+      <use href="#dm" x="1330" y="306"/><use href="#mn" x="1235" y="370"/><use href="#mn" x="1428" y="370"/><path d="M1190,306h280v194h-280ZM1470,320h70v-30h60v210h-130ZM720,404h500v96H720Z"/>
+    </g>
+    <g fill="var(--mid)">
+      <path d="M-10,350h190v150H-10ZM180,376L262,330L344,376V500H180ZM344,400h176v100H344ZM520,372h122v128H520ZM506,372L581,330L656,372ZM642,412h500v88H642ZM1142,360h150v140h-150ZM1128,360L1217,312L1306,360ZM1292,392h140v108h-140ZM1432,350h180v150h-180ZM1422,340h200v14h-200Z"/>
+    </g>
+    <g fill="url(#wn)"><path d="M0,372h184v62H0ZM230,372h92v62h-92ZM506,372h138v62H506ZM1150,372h138v62h-138ZM1426,372h180v62h-180ZM368,434h138v62H368ZM1288,434h138v62h-138Z"/></g>
+    <!-- nearest terraces: they run on into the next band -->
+    <g fill="var(--deep)">
+      <path d="M-10,452H300V424H620V440H1240V418H1610V510H-10Z"/>
+      <path d="M96,452V396h8v56ZM176,452V396h8v56ZM84,340h112v58a10,10 0 0 1 -10,8H94a10,10 0 0 1 -10,-8ZM92,328h96v14H92Z"/>
+      <path d="M1476,418V286h6v132ZM1440,300h78v5h-78ZM1450,316h58v5h-58ZM1460,332h38v5h-38Z"/>
+      <path d="M1540,418v-62h70v62Z"/>
+    </g>
+    <path d="M660,456h560v26H660ZM320,442h286v26H320ZM1262,436h330v26h-330Z" fill="url(#ja)"/>
+    <path d="M196,372Q250,404 306,424" stroke="var(--deep)" stroke-width="3" fill="none"/>
+    <path d="M205,378l26,14v36l-26,-10Z" fill="var(--gold)"/><path d="M236,395l22,11v34l-22,-8Z" fill="#fff"/><path d="M263,408l20,8v28l-20,-6Z" fill="var(--pink)"/>
+    <use href="#fl" x="470" y="426"/><use href="#fl" transform="translate(1345 420) scale(-.82 .82)"/><use href="#fl" transform="translate(1398 420) scale(.62)"/>
+    <path d="M489,288Q560,170 588,92M1331,306Q1370,190 1452,118" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+    <use href="#kt" x="588" y="88" fill="var(--teal)"/><use href="#kt" transform="translate(1455 112) rotate(18)" fill="var(--pink)"/>
+    <use href="#kt" transform="translate(1290 40) scale(.6) rotate(-14)" fill="var(--indigo)"/><use href="#kt" transform="translate(720 150) scale(.55) rotate(12)" fill="#fff"/><use href="#kt" transform="translate(1540 160) scale(.6)" fill="#fff"/>
+    <!-- cat -->
+    <path d="M716,441c-4,-26 4,-44 16,-54c-4,-8 -4,-18 -2,-28l9,8h10l9,-8c3,14 1,24 -5,31c13,12 16,34 11,51c14,2 24,12 18,27c-3,8 -12,6 -10,-1c3,-11 -6,-15 -16,-15Z" fill="var(--deep)"/><path d="M737,378h3M749,378h3" stroke="var(--gold)" stroke-width="4" stroke-linecap="round"/>
+    <!-- laptop -->
+    <path d="M806,222a14,14 0 0 1 14,-14H1060a14,14 0 0 1 14,14V424H806Z" fill="#0f0830"/><path d="M806,222a14,14 0 0 1 14,-14H1060a14,14 0 0 1 14,14" stroke="#7d6cc9" stroke-width="3" fill="none"/>
+    <path d="M820,222H1060V410H820Z" fill="var(--cream)"/><path d="M820,222H1060V246H820Z" fill="var(--teal)"/><circle cx="834" cy="234" r="4.5" fill="var(--pink)"/><circle cx="848" cy="234" r="4.5" fill="var(--gold)"/><circle cx="862" cy="234" r="4.5" fill="#fff"/>
+    <path d="M820,372Q880,350 940,372T1060,372V410H820Z" fill="var(--gold)"/>
+    <g id="reel"><path d="M846,312h188v14H846Z" fill="var(--wood)"/><path d="M880,280h14v78h-14ZM986,280h14v78h-14Z" fill="var(--wood2)"/><path d="M894,288h92v62h-92Z" fill="var(--pink)"/><path d="M902,288v62M912,288v62M922,288v62M932,288v62M942,288v62M952,288v62M962,288v62M972,288v62" stroke="#8f0d3c" stroke-width="2"/><path d="M894,288h92v14h-92Z" fill="#fff" opacity=".22"/></g>
+    <path d="M770,424h340l-12,16a6,6 0 0 1 -5,2H787a6,6 0 0 1 -5,-2Z" fill="#cfc6f2"/><path d="M900,424h80v5a4,4 0 0 1 -4,4H904a4,4 0 0 1 -4,-4Z" fill="#8f82cf"/>
+    <!-- cutting chai -->
+    <path d="M1138,392h42l-6,48h-30Z" fill="#fff" opacity=".55"/><path d="M1140,404h38l-4.500,36h-29Z" fill="#c8641c"/><path d="M1140,404h38l-1,8h-36Z" fill="#e79a4e"/><path d="M1152,382c-8,-10 8,-16 0,-28M1167,384c-8,-10 8,-16 0,-28" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+  </svg>
+  <svg class="strings" id="strings" aria-hidden="true"></svg>
+  <nav class="top" aria-label="Main"><a href="#work">Work</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></nav>
+  <div class="hi">
+    <h1>Adarsh Ashodiya</h1>
+    <p>Software engineer in Ahmedabad. I build desktop apps for Windows and macOS with Electron, TypeScript and Node.js.</p>
+    <div class="go"><a class="btn" href="#work">See the work</a><a class="btn b" href="#contact">Email me</a></div>
+  </div>
+  <nav class="kites" aria-label="Projects">
+    <a class="kite" href="#work" style="left:0;top:16%;color:light-dark(#fff,#1e1450)" aria-label="Desktop file sync app"><svg viewBox="0 0 200 236"><path d="M100,190L74,232H126Z" fill="var(--pink)"/><path d="M100,4L196,104L100,204L4,104Z" style="fill:light-dark(#2b1d78,#ffbe1a)"/><path d="M100,4L148,54L100,104L52,54Z" fill="var(--teal)"/><path d="M100,24L128,54L100,84L72,54Z" fill="#fff"/><path d="M100,4V110M100,148V204M4,104Q100,18 196,104" fill="none" stroke="var(--wood2)" stroke-width="3.500"/><text x="100" y="138">File sync</text></svg></a>
+    <a class="kite" href="#archive" style="left:37%;top:3%" aria-label="Secure Archive Viewer"><svg viewBox="0 0 200 236"><path d="M100,190L74,232H126Z" style="fill:light-dark(#2b1d78,#ffbe1a)"/><path d="M100,4L196,104L100,204L4,104Z" fill="var(--pink)"/><path d="M100,4L152,58H48Z" fill="#fff"/><path d="M100,20L134,56H66Z" fill="#2b1d78"/><path d="M100,34L121,56H79Z" fill="var(--gold)"/><path d="M100,4V98M100,164V204M4,104Q100,18 196,104" fill="none" stroke="var(--wood)" stroke-width="3.500"/><text x="100" y="126">Archive</text><text x="100" y="154">viewer</text></svg></a>
+    <a class="kite" href="#platform" style="left:71%;top:14%;color:#1e1450" aria-label="Web platform"><svg viewBox="0 0 200 236"><path d="M100,190L74,232H126Z" fill="var(--tile)"/><path d="M100,4L196,104L100,204L4,104Z" fill="#fff"/><path d="M100,4L148,54L100,104Z" fill="var(--tile)"/><path d="M52,54L76,79L52,104L28,79Z" fill="var(--pink)"/><path d="M148,54L172,79L148,104L124,79Z" fill="var(--teal)"/><path d="M100,4V98M100,164V204M4,104Q100,18 196,104" fill="none" stroke="var(--wood2)" stroke-width="3.500"/><text x="100" y="126">Web</text><text x="100" y="154">platform</text></svg></a>
+    <a class="kite" href="#chat" style="left:50%;top:52%" aria-label="Real-time chat and shop backend"><svg viewBox="0 0 200 236"><path d="M100,190L74,232H126Z" fill="var(--pink)"/><path d="M100,4L196,104L100,204L4,104Z" fill="var(--teal)"/><circle cx="72" cy="74" r="19" fill="#fff"/><circle cx="128" cy="74" r="19" fill="#fff"/><circle cx="76" cy="74" r="9" fill="var(--indigo)"/><circle cx="124" cy="74" r="9" fill="var(--indigo)"/><path d="M100,4V114M100,152V204M4,104Q100,18 196,104" fill="none" stroke="var(--wood2)" stroke-width="3.500"/><text x="100" y="142">Chat</text></svg></a>
+  </nav>
+</header>
+
+<style>
+#work{background:var(--deep);color:var(--cream)}
+.duo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);margin-top:clamp(36px,5vw,60px);align-items:end}
+.roof{height:78px;margin-inline:-14px;clip-path:polygon(9% 0,91% 0,100% 100%,0 100%);background:radial-gradient(circle at 50% -4px,var(--tile) 20px,#a93412 21px 23px,#0000 24px) 0 0/34px 20px,radial-gradient(circle at 50% -4px,var(--tile) 20px,#a93412 21px 23px,#0000 24px) 17px 10px/34px 20px,#c43f1c}
+.floor{position:relative;display:grid;grid-template-columns:minmax(0,168px) minmax(0,1fr);gap:clamp(16px,2.6vw,30px);align-items:center;padding:40px clamp(16px,2.6vw,30px) 26px;background:var(--c);color:var(--t,#fff)}
+.floor::before{content:"";position:absolute;inset:0 0 auto;height:18px;background:radial-gradient(circle at 50% 0,var(--wood2) 13px,var(--wood) 14px 16px,#0000 17px) 50% 0/32px 18px repeat-x}
+.floor p{margin-top:6px}.plinth{height:22px;margin-inline:-14px;background:linear-gradient(var(--wood2) 50%,var(--wood) 0)}
+.win{background:#fff;color:var(--indigo);border-radius:12px;overflow:hidden;box-shadow:14px 14px 0 var(--pink)}
+.bar{display:flex;gap:7px;align-items:center;background:var(--teal);color:#fff;padding:11px 14px;font-weight:600;line-height:1.2}.bar i{width:11px;height:11px;border-radius:50%;background:var(--gold)}.bar i:first-child{background:#ff7aa6}.bar i:nth-child(3){background:#fff}.bar b{margin-left:8px;font-weight:600}
+.files button{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;min-height:56px;padding:7px 14px;border:0;border-top:1px solid #e4def5;background:#fff;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.files button:hover{background:#fff3cf}.files li:first-child button{border:0}.files button:focus-visible{outline-offset:-4px}
+.files strong{display:block;font-weight:600;line-height:1.2}.files small{font-size:14px;color:#574c8a}.files em{font-style:normal;font-weight:600;font-size:15px;color:var(--teal)}.files [aria-pressed=true] em{color:var(--pink)}
+.files path{transition:fill .3s}
+.disk{padding:14px;background:#efeafd;line-height:1.3}.meter{height:14px;border-radius:7px;background:#cfc6f2;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--pink);transition:width .45s cubic-bezier(.3,1.2,.5,1)}
+.note{font-size:15px;margin-top:30px;color:#cfc6f2}
+@media(max-width:899px){.duo{grid-template-columns:minmax(0,1fr)}.roof,.plinth{margin-inline:-8px}.win{margin-right:14px}}
+@media(max-width:480px){.floor{grid-template-columns:minmax(0,1fr)}.floor svg{width:150px}}
+</style>
+<main>
+<section class="band" id="work"><div class="in">
+  <h2>Desktop file sync app</h2>
+  <p class="lead">A sync client for Windows and macOS, in production use. I build and maintain it, owning features end to end, from the Node.js main process to the Angular screens.</p>
+  <p class="with">Electron, Node.js, Angular, SQLite</p>
+  <div class="duo">
+    <div class="house">
+      <div class="roof"></div>
+      <div class="floor" style="--c:var(--gold);--t:var(--indigo)">
+        <svg viewBox="0 0 168 130" aria-hidden="true"><path d="M44,122V52a40,40 0 0 1 80,0V122Z" fill="#fff"/><path d="M44,122V52a40,40 0 0 1 80,0V122Z" fill="none" stroke="var(--wood)" stroke-width="7"/><path d="M44,44L10,34V116L44,122ZM124,44L158,34V116L124,122Z" fill="var(--teal)"/><path d="M18,48L36,53V72L18,69ZM18,80L36,83V104L18,101ZM150,48L132,53V72L150,69ZM150,80L132,83V104L150,101Z" fill="#00544f"/><path d="M56,52h56v44H56Z" fill="var(--indigo)"/><path d="M62,60h18v30H62Z" fill="var(--pink)"/><path d="M86,60h20v7H86ZM86,72h20v7H86ZM86,84h13v6H86Z" fill="var(--gold)"/><path d="M36,120h96v8H36Z" fill="var(--wood)"/></svg>
+        <div><h3>Renderer, the part people see</h3><p>TypeScript and Angular screens on NgRx and RxJS reactive state. Lazy loading cuts startup time, and Jest unit tests cover the modules.</p></div>
+      </div>
+      <div class="floor" style="--c:var(--pink)">
+        <svg viewBox="0 0 168 130" aria-hidden="true"><path d="M92,30h68v94H92Z" fill="var(--wood)"/><path d="M98,37h56v23H98ZM98,66h56v23H98ZM98,95h56v23H98Z" fill="var(--wood2)"/><path d="M120,48h12M120,77h12M120,106h12" stroke="var(--gold)" stroke-width="5" stroke-linecap="round"/><path d="M12,124L36,70L62,124" fill="none" stroke="var(--indigo)" stroke-width="7"/><circle cx="36" cy="66" r="31" fill="var(--indigo)"/><circle cx="36" cy="66" r="24" fill="var(--gold)"/><path d="M36,42V90M12,66H60M19,49L53,83M53,49L19,83" stroke="var(--indigo)" stroke-width="4"/><circle cx="36" cy="66" r="6" fill="#fff"/><path d="M36,35Q80,14 118,46" fill="none" stroke="#fff" stroke-width="3"/><path d="M105,33l16,15l-20,3Z" fill="#fff"/></svg>
+        <div><h3>Main process, where files move</h3><p>A sync engine built on sparse files. SQLite access, API calls and file I/O run as event-driven work, so the interface stays responsive under heavy sync.</p></div>
+      </div>
+      <div class="floor" style="--c:var(--teal)">
+        <svg viewBox="0 0 168 130" aria-hidden="true"><g fill="none" stroke="var(--gold)"><circle cx="48" cy="72" r="27" stroke-width="13"/><circle cx="48" cy="72" r="38" stroke-width="13" pathLength="16" stroke-dasharray="1 1"/></g><g fill="none" stroke="var(--indigo)"><circle cx="98" cy="36" r="14" stroke-width="9"/><circle cx="98" cy="36" r="22" stroke-width="9" pathLength="16" stroke-dasharray="1 1"/></g><path d="M84,74h26l8,9h42v41H84Z" fill="#fff"/><path d="M84,90h76v34H84Z" fill="#dff3f1"/><circle cx="154" cy="118" r="12" fill="var(--pink)"/><path d="M148,118l4.500,5l8,-9" stroke="#fff" stroke-width="3.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><h3>Native code, close to the system</h3><p>A macOS FinderSync extension shows sync status and actions inside Finder. C++ Node addons take heavy file operations off the JavaScript path.</p></div>
+      </div>
+      <div class="plinth"></div>
+    </div>
+    <div>
+      <h3 style="font-size:26px">Every file in view, only opened ones on disk</h3>
+      <p style="margin:8px 0 24px">That is what sparse files make possible for large projects. Open a file to bring it down, then free up the space when you are done.</p>
+      <div class="win"><div class="bar"><i></i><i></i><i></i><b>Project folder</b></div><ul class="files" id="files"></ul><div class="disk" aria-live="polite"><span id="used"></span><div class="meter"><i id="fill"></i></div></div></div>
+      <p class="note">Sample files, for illustration.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.pair.r{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.pair svg{width:100%;overflow:visible}
+.say p+p,.say h2+p{margin-top:16px}
+@media(max-width:760px){.pair,.pair.r{grid-template-columns:minmax(0,1fr)}.pair .pic{max-width:520px}.pair.r .pic{order:2}}
+</style>
+<section class="band" id="platform"><div class="in pair">
+  <div class="say">
+    <h2>Project data platform</h2>
+    <p class="lead">A common data environment on the web that had grown into one large codebase.</p>
+    <p class="with">Angular 13+, NgRx, TypeScript</p>
+    <p>I extracted micro-frontend Angular apps from the monolith, so each can be developed as a module and released independently.</p>
+    <p>I also integrated the new frontend with legacy JSP platforms, so other products can reuse it and backward compatibility holds.</p>
+  </div>
+  <div class="pic"><svg id="patch" viewBox="0 0 620 450" role="img" aria-label="A large patchwork kite with five patches lifting away as small kites of their own"></svg></div>
+</div></section>
+
+<style>
+#archive{background:var(--pink);color:#fff}
+#archive dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:26px clamp(20px,3vw,40px);margin-top:28px}
+dt{font-weight:700;font-size:19px}dd{margin:3px 0 0;overflow-wrap:anywhere}
+</style>
+<section class="band" id="archive"><div class="in pair r">
+  <div class="pic"><svg viewBox="0 0 480 430" role="img" aria-label="An envelope inside an envelope, holding a key and fastened with a padlock">
+    <path d="M52,414H440L466,430H78Z" fill="#8f0d3c"/>
+    <path d="M40,190L240,40L440,190V410H40Z" fill="#e59a00"/><path d="M40,190L240,40L440,190Z" fill="#c97f00"/>
+    <path d="M96,150L240,62L384,150V330H96Z" fill="#fff"/><path d="M96,150L240,62L384,150Z" fill="#d9d0f5"/>
+    <g transform="rotate(-5 240 130)"><path d="M136,16H344V250H136Z" fill="var(--teal)"/><path d="M136,16H344V30H136Z" fill="#009c96"/><g fill="none" stroke="var(--gold)" stroke-width="15"><circle cx="196" cy="92" r="28"/><path d="M224,92H308M290,92V120M266,92V112" stroke-linecap="square"/></g></g>
+    <path d="M96,150L240,250L384,150V340H96Z" fill="#fff"/><path d="M96,340L240,232L384,340Z" fill="#ece6fb"/>
+    <path d="M40,190L240,320L440,190V410H40Z" fill="var(--gold)"/><path d="M40,410L210,300L240,320L270,300L440,410Z" fill="#ffd054"/><path d="M440,190V410H400V216Z" fill="#e59a00"/>
+    <g><path d="M206,308V282a34,34 0 0 1 68,0V308" fill="none" stroke="#cfc6f2" stroke-width="14"/><path d="M190,304H290a8,8 0 0 1 8,8V376a12,12 0 0 1 -12,12H194a12,12 0 0 1 -12,-12V312a8,8 0 0 1 8,-8Z" fill="var(--indigo)"/><path d="M182,312a8,8 0 0 1 8,-8H290a8,8 0 0 1 8,8v6H182Z" fill="#4a3aa6"/><circle cx="240" cy="338" r="10" fill="var(--gold)"/><path d="M236,340h8l4,26h-16Z" fill="var(--gold)"/></g>
+  </svg></div>
+  <div class="say">
+    <h2>Secure Archive Viewer</h2>
+    <p class="lead">An Electron desktop app for browsing archives kept in AWS S3 and Azure Blob Storage, designed around what could go wrong.</p>
+    <dl>
+      <div><dt>Credentials</dt><dd>Electron safeStorage, backed by the OS keychain or DPAPI, plus envelope encryption.</dd></div>
+      <div><dt>Local data</dt><dd>An SQLCipher-encrypted SQLite database, through better-sqlite3-multiple-ciphers.</dd></div>
+      <div><dt>Processes</dt><dd>Security-first IPC, with firm boundaries between processes.</dd></div>
+      <div><dt>Threat review</dt><dd>A SECURITY.md covering key derivation, the Linux safeStorage fallback and cache purging.</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<style>#chat{background:var(--teal);color:#fff}#chat text{font:600 21px "Anek Latin",system-ui,sans-serif;fill:var(--indigo)}</style>
+<section class="band" id="chat"><div class="in pair">
+  <div class="say">
+    <h2>Chat app and shop backend</h2>
+    <p class="lead">Two builds on Socket.IO, Express.js and MongoDB.</p>
+    <p>The chat app carries messages both ways in real time and shows who is present.</p>
+    <p>The shop backend is a set of Express and MongoDB REST APIs for products, cart and orders, with JWT authentication.</p>
+  </div>
+  <div class="pic"><svg viewBox="0 0 620 330" role="img" aria-label="Two rooftops joined by a tin-can telephone. One asks 'Are you online?' and the other answers 'Right here'">
+    <path d="M0,230H190V330H0ZM430,204H620V330H430Z" fill="var(--indigo)"/><path d="M-6,218H198V234H-6ZM422,192H626V208H422Z" fill="var(--tile)"/>
+    <path d="M28,330V280a18,18 0 0 1 36,0V330ZM104,330V280a18,18 0 0 1 36,0V330ZM462,330V262a18,18 0 0 1 36,0V330ZM546,330V262a18,18 0 0 1 36,0V330Z" fill="var(--gold)"/>
+    <path d="M176,184Q312,270 446,158" stroke="#fff" stroke-width="3.500" fill="none"/>
+    <g id="can"><path d="M92,150H164V218H92Z" fill="#cfd8e6"/><path d="M92,162H164V206H92Z" fill="var(--pink)"/><path d="M92,200H164V206H92Z" fill="#9b0e40"/><ellipse cx="164" cy="184" rx="11" ry="34" fill="#eef2f8"/><ellipse cx="92" cy="184" rx="11" ry="34" fill="#8a97ad"/><ellipse cx="92" cy="184" rx="7" ry="27" fill="#3c4660"/></g>
+    <g transform="translate(622 -26) scale(-1 1)"><path d="M92,150H164V218H92Z" fill="#cfd8e6"/><path d="M92,162H164V206H92Z" fill="var(--gold)"/><path d="M92,200H164V206H92Z" fill="#d18c00"/><ellipse cx="164" cy="184" rx="11" ry="34" fill="#eef2f8"/><ellipse cx="92" cy="184" rx="11" ry="34" fill="#8a97ad"/><ellipse cx="92" cy="184" rx="7" ry="27" fill="#3c4660"/></g>
+    <path d="M22,54a14,14 0 0 1 14,-14H196a14,14 0 0 1 14,14V90a14,14 0 0 1 -14,14H92L70,132V104H36a14,14 0 0 1 -14,-14Z" fill="#fff"/><text x="43" y="79">Are you online?</text>
+    <path d="M422,30a14,14 0 0 1 14,-14H576a14,14 0 0 1 14,14V66a14,14 0 0 1 -14,14H560V106L536,80H436a14,14 0 0 1 -14,-14Z" fill="var(--gold)"/><circle cx="446" cy="48" r="8" fill="#0a8a3c"/><text x="463" y="55">Right here</text>
+    <g fill="#fff"><path d="M282,214l22,5l-3,17l-22,-5Z"/><path d="M281,214l10,11l12,-6" stroke="var(--teal)" stroke-width="2" fill="none"/></g>
+  </svg></div>
+</div></section>
+
+<style>
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px clamp(20px,4vw,56px);margin-top:48px}
+.reels li{position:relative;margin-inline:34px;padding:20px 22px 18px;background:repeating-linear-gradient(91deg,rgb(0 0 0/.11) 0 1px,#0000 1px 5px),var(--c);color:var(--t,#fff)}
+.reels li::before,.reels li::after{content:"";position:absolute;top:-13px;bottom:-13px;left:-34px;width:36px;background:linear-gradient(90deg,var(--wood2) 60%,var(--wood) 0) right/14px 100% no-repeat,linear-gradient(var(--wood2) 60%,var(--wood) 0) left/24px 24px no-repeat}
+.reels li::after{left:auto;right:-34px;transform:scaleX(-1)}
+.reels p{margin-top:4px;font-weight:500}
+</style>
+<section class="band" id="toolkit"><div class="in">
+  <h2>Toolkit</h2>
+  <p class="lead">Electron first, with the web, data and cloud tools that sit around a desktop app.</p>
+  <ul class="reels">
+    <li style="--c:var(--pink)"><h3>Desktop</h3><p>Electron.js (main and renderer processes, IPC, preload), Windows and macOS builds, C++ Node addons, macOS FinderSync, safeStorage</p></li>
+    <li style="--c:var(--teal)"><h3>Frontend</h3><p>Angular 13+, RxJS, NgRx, reactive forms, lazy loading, micro-frontends, Tailwind CSS</p></li>
+    <li style="--c:#43339f"><h3>Backend and data</h3><p>Node.js, Express.js, WebSocket and Socket.IO, SQLite (better-sqlite3, SQLCipher), MongoDB, REST APIs</p></li>
+    <li style="--c:#fff;--t:var(--indigo)"><h3>Languages</h3><p>TypeScript, JavaScript (ES6+), Node.js, HTML, CSS</p></li>
+    <li style="--c:#b8380f"><h3>Quality</h3><p>Jest unit testing, async and event-driven design, performance profiling</p></li>
+    <li style="--c:var(--pink)"><h3>Cloud storage</h3><p>AWS S3 and Azure Blob Storage SDKs</p></li>
+  </ul>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--deep);color:var(--cream);position:relative;overflow:hidden}
+.lamps{width:100%;height:auto;min-height:150px;display:block}
+footer .band{padding-top:clamp(20px,3vw,40px)}
+footer .pair{align-items:start}
+.mail{display:block;font-weight:600;font-size:clamp(19px,2.7vw,30px);line-height:1.25;margin-top:22px;overflow-wrap:anywhere;text-underline-offset:6px;text-decoration-thickness:2px}
+.path li+li{margin-top:30px}.path b{display:block;font:400 clamp(30px,3.6vw,42px)/1.1 Shrikhand,Georgia,serif;color:var(--gold);margin-bottom:6px}
+.end{margin-top:clamp(40px,6vw,72px);font-size:15px;color:#cfc6f2}
+</style>
+<footer id="contact">
+  <svg class="lamps" id="lamps" viewBox="0 0 1400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="band"><div class="in">
+    <div class="pair">
+      <div>
+        <h2>Get in touch</h2>
+        <a class="mail" id="mail" href="mailto:adarshashodiya420@gmail.com">adarshashodiya420@gmail.com</a>
+        <div class="go"><button class="btn" id="copy" type="button">Copy email address</button><a class="btn" style="background:#4a3aa6" href="https://linkedin.com/in/adarsh-a-649622226">LinkedIn profile</a></div>
+      </div>
+      <ul class="path">
+        <li><b>3+ years</b><h3>Software Engineer-1, Asite Solutions Pvt. Ltd.</h3><p>Ahmedabad, January 2023 to now</p></li>
+        <li><b>9.20 CGPA</b><h3>B.E. in IT, V.V.P. Engineering College</h3><p>Rajkot, June 2019 to June 2023</p></li>
+      </ul>
+    </div>
+    <p class="end">The kites are for Uttarayan, the January festival when Ahmedabad moves up to its rooftops. <a href="#top">Back to the roof</a></p>
+  </div></div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+
+// Hero: four kites tied to the reel on the laptop screen; the pointer is the wind.
+const hero=$('top'),strings=$('strings'),still=matchMedia('(prefers-reduced-motion:reduce)');
+const kites=[...document.querySelectorAll('.kite')].map((el,i)=>({el,i,x:0,y:0}));
+strings.innerHTML=kites.map(()=>'<path/>').join('');
+const lines=[...strings.children];
+let px=-9999,py=-9999,end={x:0,y:0},live=true,raf=0;
+function measure(){
+  const h=hero.getBoundingClientRect(),r=$('reel').getBoundingClientRect();
+  end={x:r.left-h.left+r.width/2,y:r.top-h.top+r.height*.35,w:r.width*.4};
+  const box=hero.querySelector('.kites');
+  for(const k of kites){k.cx=box.offsetLeft+k.el.offsetLeft+k.el.offsetWidth/2;k.cy=box.offsetTop+k.el.offsetTop+k.el.offsetHeight*.44}
+}
+function draw(t){
+  for(const k of kites){
+    const s=still.matches?0:t/1000,p=k.i*1.9;
+    let tx=Math.sin(s*.7+p)*9+Math.sin(s*1.3+p*2)*4,ty=Math.cos(s*.55+p)*7;
+    const dx=k.cx-px,dy=k.cy-py,d=Math.hypot(dx,dy);
+    if(!still.matches&&d<280&&d>60){const f=(1-d/280)*34;tx+=dx/d*f;ty+=dy/d*f}
+    k.x+=(tx-k.x)*.06;k.y+=(ty-k.y)*.06;
+    const rot=[-9,4,12,-4][k.i]+k.x*.55;
+    k.el.style.transform=`translate(${k.x.toFixed(2)}px,${k.y.toFixed(2)}px) rotate(${rot.toFixed(2)}deg)`;
+    const x=k.cx+k.x,y=k.cy+k.y,ex=end.x+(k.i-1.5)*end.w*.22;
+    lines[k.i].setAttribute('d',`M${x},${y}Q${x+(ex-x)*.42},${y+(end.y-y)*.78} ${ex},${end.y}`);
+  }
+}
+function loop(t){raf=0;draw(t);if(live&&!still.matches)raf=requestAnimationFrame(loop)}
+const wake=()=>{if(!raf)raf=requestAnimationFrame(loop)};
+hero.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const h=hero.getBoundingClientRect();px=e.clientX-h.left;py=e.clientY-h.top});
+hero.addEventListener('pointerleave',()=>{px=py=-9999});
+const sizeWatch=new ResizeObserver(()=>{measure();wake()});sizeWatch.observe(hero);
+const seenWatch=new IntersectionObserver(e=>{live=e[0].isIntersecting;if(live)wake()});seenWatch.observe(hero);
+still.addEventListener('change',wake);
+
+// On-demand files (sizes in MB)
+const files=[['Site plan.dwg',48,1],['Tower model.ifc',1200,0],['Drone survey.tif',640,0],['Contract set.pdf',36,0],['Walkthrough.mp4',880,0]];
+const size=m=>m>=1000?(m/1000).toFixed(1)+' GB':m+' MB',total=files.reduce((a,f)=>a+f[1],0);
+$('files').innerHTML=files.map((f,i)=>`<li><button type="button" id="file-${i}"><svg width="30" height="36" viewBox="0 0 30 36" aria-hidden="true"><path d="M2,2H19L28,11V34H2Z" stroke="#d6175c" stroke-width="2.500" stroke-linejoin="round"/><path d="M19,2V11H28" fill="none" stroke="#d6175c" stroke-width="2.500" stroke-linejoin="round"/></svg><span><strong>${f[0]}</strong><small></small></span><em></em></button></li>`).join('');
+function disk(){
+  let used=0;
+  files.forEach((f,i)=>{
+    const b=$('file-'+i);if(f[2])used+=f[1];
+    b.setAttribute('aria-pressed',!!f[2]);
+    b.querySelector('small').textContent=size(f[1])+(f[2]?', on disk':', in the cloud');
+    b.querySelector('em').textContent=f[2]?'Free up':'Open';
+    const p=b.querySelector('path');p.setAttribute('fill',f[2]?'#ffbe1a':'#fff');p.setAttribute('stroke-dasharray',f[2]?'0':'4 4');
+  });
+  $('used').textContent=`Using ${size(used)} of disk for a ${size(total)} project`;
+  $('fill').style.width=(used/total*100)+'%';
+}
+files.forEach((f,i)=>$('file-'+i).addEventListener('click',()=>{f[2]=f[2]?0:1;disk()}));disk();
+
+// Patchwork kite with patches lifting off
+const S=47,C=['#fff','#d6175c','#007a76','#1e1450','#e2502a'],cell=(x,y,c,m,r=0,tail='')=>`<g transform="translate(${x} ${y}) rotate(${r})">${tail}<path d="M0,-${S}L${S},0L0,${S}L-${S},0Z" fill="${C[c]}" stroke="#ffbe1a" stroke-width="2"/>${m===0?`<circle r="13" fill="${c===0?C[1]:'#ffbe1a'}"/>`:m===1?`<path d="M0,-22L22,0L0,22L-22,0Z" fill="${c===0?C[2]:'#fff'}"/>`:`<path d="M0,-${S}L${S},0L0,${S}Z" fill="#000" opacity=".16"/>`}</g>`;
+const away={'3,0':[150,-46,14],'3,1':[215,16,-10],'3,2':[118,40,8],'2,0':[52,-60,-12],'3,3':[196,96,18]};
+let base='',gone='';
+for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+  const x=205+(i-j)*S,y=28+(i+j+1)*S,c=(i*3+j*2)%5,m=(i+j)%3,a=away[i+','+j];
+  if(a){
+    base+=`<path d="M${x},${y-S+4}L${x+S-4},${y}L${x},${y+S-4}L${x-S+4},${y}Z" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 6" opacity=".6"/>`;
+    gone+=`<path d="M${x},${y}Q${x+a[0]*.5},${y+a[1]+60} ${x+a[0]},${y+a[1]}" fill="none" stroke="var(--ink)" stroke-width="1.500"/>`+cell(x+a[0],y+a[1],c,m,a[2],`<path d="M0,${S-8}L-12,${S+18}H12Z" fill="${C[(c+1)%5]}"/>`);
+  }else base+=cell(x,y,c,m);
+}
+$('patch').innerHTML=`<path d="M205,404L180,446H230Z" fill="${C[1]}"/>`+base+`<path d="M205,28V404M17,216Q205,40 393,216" fill="none" stroke="var(--wood)" stroke-width="5" opacity=".9"/>`+gone;
+
+// Paper lanterns strung on a kite line
+const lampY=x=>70+Math.sin(x/1400*Math.PI)*62-x*.02;
+let lamps=`<path d="M-20,${lampY(-20)}`;for(let x=0;x<=1420;x+=20)lamps+=`L${x},${lampY(x)}`;lamps+='" fill="none" stroke="#cfc6f2" stroke-width="2"/>';
+for(let i=0;i<13;i++){const x=50+i*108,y=lampY(x),c=['#ffbe1a','#ff5d8f','#19b3ab'][i%3];
+  lamps+=`<g transform="translate(${x} ${y})"><circle cy="46" r="66" fill="${c}" opacity=".10"/><circle cy="46" r="46" fill="${c}" opacity=".13"/><path d="M0,0V14M-13,14H13" stroke="#cfc6f2" stroke-width="3"/><path d="M-13,14C-34,26 -34,62 -15,78H15C34,62 34,26 13,14Z" fill="${c}"/><path d="M0,14C13,30 13,62 0,78C-13,62 -13,30 0,14Z" fill="#fff6dc" opacity=".75"/><path d="M-12,78H12V84H-12Z" fill="#8a451c"/><path d="M-6,84V98M0,84V103M6,84V98" stroke="${c}" stroke-width="2.500"/></g>`}
+$('lamps').innerHTML=lamps;
+
+// Copy email
+$('copy').addEventListener('click',async()=>{
+  const b=$('copy');
+  try{await navigator.clipboard.writeText($('mail').textContent);b.textContent='Copied'}
+  catch{const r=document.createRange();r.selectNodeContents($('mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now press copy'}
+  setTimeout(()=>b.textContent='Copy email address',2200);
+});
+}
+</script>
+</body>
+</html>
